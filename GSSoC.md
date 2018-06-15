@@ -11,3 +11,4 @@
 - Write explanations to the problems solved including some analysis and approach to ultimately reach a better algorithm
 - Explain the implementations of the data structures/algorithms
 - Share your experience with taking part in online contests
+- Animations to understand some of the data structures/algorithms

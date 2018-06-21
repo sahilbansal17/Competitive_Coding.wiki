@@ -2,35 +2,55 @@
 
 ### 1. Beginner:
 
-#### Data Structures provided in Standard Template Library (STL) in C++
-- Dynamic Arrays
-- Set structures
-- Map structures
-- Bitset
-- Dequeue
+#### Arrays and Lists; operations & related DS
+- Array (Both sorted and unsorted) : 
+1. Insertion, Deletion, Search (Linear, Binary)
+2. Array doubling and its amortized compexity.
+3. Dynamic Arrays: Vector(STL)
+- List (Both sorted and unsorted) 
+1. Insertion, Deletion, Search, Reversal, Traversal
+2. Doubly and Circular Linked List
+3. List implemenations in STL (List, Forward List)
 - Stack
+1. Push, Pop
+2. Stack reversal and sorting
+3. STL implementation
 - Queue
-- Priority Queue
+1. Push, Pop
+2. Deques and Circular Queues
+3. STL implementation
 
-**Idea**: Explain usage of various functions in these STL containers by writing code for each of them. Also, you can implement them yourselves if you wish to.
+### 2. Intermediate
+#### Tree related DS
+- Binary Tree and BST
+1. Insertion, Deletion, Traversal, Search
+2. LCA, Construction, Height related operations
+3. STL implementation of Height Balanced trees (Set and Map)
+- Heap
+1. Insertion, Deletion, Traversal
+2. Construction 
+3. Heapsort
+4. Use as Priority Queue ADT and it's STL implementation (priority_queue)
+- Disjoint Set Union
+1. Operations
+2. Use in Graphs and related problems
+3. Path compression and Union by rank
+4. Complexity analysis (Advanced)
+- Segment Tree
+1. Basics
+2. Complexity analysis
+
+### Graphs
+1. Construction: List and Matrix
+2. Basics of Graph theory (Notation, Terminology)
+3. Traversal
+4. Complexity analysis
 
 #### Related features in C++ :
 - Iterators and ranges
 - Policy-based data structures
 
-#### Trees
-- Binary Search Trees 
-
-### 2. Intermediate: 
-
-- Heaps and Priority Queues
-    - As a sub part, implement the **Huffman Tree**.
-- Union Find / Disjoint Set
-- Tries
-- Segment Tree
-- Binary Indexed Tree
-
-### 3. Proficient:
+### 3. Advanced (Not a priority for those studying for Interns/Placements)
 
 - Interval Tree
 - Suffix Array
@@ -38,7 +58,7 @@
 - Suffix Automaton
 - Suffix Tree
 
-### 4. Expert:
+### 4. Expert (Not a priority for those studying for Interns/Placements)
 
 - Heavy-light decomposition
 - Treap / Cartesian Tree

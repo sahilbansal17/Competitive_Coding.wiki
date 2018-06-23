@@ -26,6 +26,7 @@ If an issue for the DS/Algo you wish to contribute to is not yet created, please
 - If there are other persons who have already claimed the issue, don't worry, there is _so much to contribute to_ in this repository. Please don't spam in that issue. 
 - If no one is working on it, please comment on the issue that _I am working on this issue_.
 - If you have taken up one issue, you _cannot_ take up another issue _unless_ you finish the previous issue (fully accepted PR). This would make sure that things are normalized for everyone.
+- An issue may have some sub-tasks, each of which if independent, can be taken up by different participants.
 
 ### Working on Issues:
 - We really want you to work on the issues yourself, rather than taking up the code from somewhere and pasting it here. So, please **DON'T PLAGIARIZE**, if we find out, then you can be disqualified from this project.

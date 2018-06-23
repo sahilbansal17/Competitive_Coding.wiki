@@ -1,14 +1,41 @@
-# GSSoC Ideas
-## Coding Part
+# GSSoC
+## What to contribute?
+### Coding Part
 - Implementation of data structures and algorithms
 - Solutions to problems of varying difficulty levels on various websites 
-
-## Documentation Part
-- Prepare a list of problems for different problem categories with increasing order of difficulties 
-- Prepare a list of resources which can be used to learn new concepts 
  
-## Competitive Coding Blog
+### Blog
 - Write explanations to the problems solved including some analysis and approach to ultimately reach a better algorithm
 - Explain the implementations of the data structures/algorithms
-- Share your experience with taking part in online contests
-- Animations to understand some of the data structures/algorithms
+- Share your experience with taking part in online contests [_optional_]
+- Animations to understand some of the data structures/algorithms [_not finalized_]
+
+## How to contribute?
+
+### Issues:
+- There will be separate issues for various [Data structure](https://github.com/sahilbansal17/Competitive_Coding/wiki/Data-Structures) and [Algorithm](https://github.com/sahilbansal17/Competitive_Coding/wiki/Algorithms) implementations.
+- For problem solutions, details are to be finalized.
+
+If an issue for the DS/Algo you wish to contribute to is not yet created, please write about it in Slack channel. We will create an issue for that ASAP.
+
+### Choosing Issues:
+- The sole purpose of the contribution should be that you _understand_, **learn** and _implement_ those Data structures and algorithms which you have not implemented before.
+- So, rather than choosing issues to get more points, please focus on the learning part and choose issues wisely.
+
+### Taking up Issues:
+- Please comment on the issue that _I wish to work on this issue_.
+- If there are other persons who have already claimed the issue, don't worry, there is _so much to contribute to_ in this repository.  
+- If you have taken up one issue, you _cannot_ take up another issue _unless_ you finish the previous issue (fully accepted PR). This would make sure that things are normalized for everyone.
+
+### Working on Issues:
+- We really want you to work on the issues yourself, rather than taking up the code from somewhere and pasting it here. So, please **DON'T PLAGIARIZE**, if we find out, then you can be disqualified from this project.
+- After you are done, please send a pull request mentioning the issue in the description.
+
+### Acceptance of Pull request:
+- Your code would be reviewed for the following points:
+    - It should work well.
+    - It should have proper indentation.
+    - It should be well commented.
+- After your pull request for this issue is accepted, you can start claiming another issue. 
+ 
+If there is anything you think can be improved, let us discuss over it in the Slack channel.

@@ -6,7 +6,8 @@
 - **Array (Both sorted and unsorted)** 
   1. Insertion, Deletion, Search (Linear, Binary)
   2. Array doubling and its amortized complexity
-  3. Dynamic Arrays: Vector(STL)
+  3. Dynamic Arrays: Vector(STL) operations.
+  4. Array rotation
 - **List (Both sorted and unsorted)** 
   1. Insertion, Deletion, Search, Reversal, Traversal
   2. Doubly and Circular Linked List
@@ -25,7 +26,7 @@
 - **Binary Tree and BST**
   1. Insertion, Deletion, Traversal, Search
   2. LCA, Construction, Height related operations
-  3. STL implementation of Height Balanced trees (Set and Map)
+  3. STL implementation of Height-Balanced trees (Set and Map)
 - **Heap**
   1. Insertion, Deletion, Traversal
   2. Construction 

@@ -2,19 +2,18 @@
 ## What to contribute?
 ### Coding Part
 - Implementation of data structures and algorithms
-- Solutions to problems of varying difficulty levels on various websites 
  
-### Blog
+### Blog [_not finalized_]
 - Write explanations to the problems solved including some analysis and approach to ultimately reach a better algorithm
 - Explain the implementations of the data structures/algorithms
-- Share your experience with taking part in online contests [_optional_]
-- Animations to understand some of the data structures/algorithms [_not finalized_]
+- Share your experience with taking part in online contests 
+- Animations to understand some of the data structures/algorithms
 
 ## How to contribute?
 
 ### Issues:
 - There will be separate issues for various [Data structure](https://github.com/sahilbansal17/Competitive_Coding/wiki/Data-Structures) and [Algorithm](https://github.com/sahilbansal17/Competitive_Coding/wiki/Algorithms) implementations.
-- For problem solutions, details are to be finalized.
+- ~Problem solutions~ are **no longer** a part of GSSoC. You can contribute for them, but it would not count towards your score.
 
 If an issue for the DS/Algo you wish to contribute to is not yet created, please write about it in Slack channel. We will create an issue for that ASAP or even you can create an issue for it yourself. We will review it and add appropriate labels.
 

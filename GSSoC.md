@@ -16,15 +16,15 @@
 - There will be separate issues for various [Data structure](https://github.com/sahilbansal17/Competitive_Coding/wiki/Data-Structures) and [Algorithm](https://github.com/sahilbansal17/Competitive_Coding/wiki/Algorithms) implementations.
 - For problem solutions, details are to be finalized.
 
-If an issue for the DS/Algo you wish to contribute to is not yet created, please write about it in Slack channel. We will create an issue for that ASAP.
+If an issue for the DS/Algo you wish to contribute to is not yet created, please write about it in Slack channel. We will create an issue for that ASAP or even you can create an issue for it yourself. We will review it and add appropriate labels.
 
 ### Choosing Issues:
 - The sole purpose of the contribution should be that you _understand_, **learn** and _implement_ those Data structures and algorithms which you have not implemented before.
 - So, rather than choosing issues to get more points, please focus on the learning part and choose issues wisely.
 
 ### Taking up Issues:
-- Please comment on the issue that _I wish to work on this issue_.
-- If there are other persons who have already claimed the issue, don't worry, there is _so much to contribute to_ in this repository.  
+- If there are other persons who have already claimed the issue, don't worry, there is _so much to contribute to_ in this repository. Please don't spam in that issue. 
+- If no one is working on it, please comment on the issue that _I am working on this issue_.
 - If you have taken up one issue, you _cannot_ take up another issue _unless_ you finish the previous issue (fully accepted PR). This would make sure that things are normalized for everyone.
 
 ### Working on Issues:

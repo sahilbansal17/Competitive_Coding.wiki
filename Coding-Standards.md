@@ -39,7 +39,7 @@ int findMax(int array[], int size){
 Please don't mix different indentation style in a program and only use the following scheme:
 
 ### 4 Spaces/1 Tab indent
-Every next level of block of code should be indented with _4 spaces_ or _1 tab_ from the previous level. In the following example, *if* block have one level higher indentation than the *for* block. 
+Every next level of block of code should be indented with _4 spaces_ or _1 tab_ from the previous level. In the following example, *if* block has one level higher indentation than the *for* block. 
 
 _Note_: Pull Requests having codes with bad indentation might be rejected.
 ```
@@ -97,6 +97,12 @@ void findMinimum(...){
 ```
 // declaring three integers 
 int x, y, z;
+
+// taking multiple variables as input using single cin statement
+cin >> x >> y >> z;
+
+// printing these variable using single cout statement
+cout << x << " " << y << " " << z;
 ```
 - For some lengthy mathematical expressions, always use proper spaces. e.g:
 ```

@@ -125,3 +125,7 @@ if (x && y && myFunctionThatReturnsBool()
     && (15 > 12 || 2 < 3)) { 
 }
 ```
+
+## Don'ts
+- Don't use ```#include<bits/stdc++.h>``` in C++ codes. It increase compile time and does not support all compilers.
+- Don't commit any binary file. You can use .gitignore file that handles it automatically.

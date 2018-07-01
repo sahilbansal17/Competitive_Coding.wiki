@@ -49,7 +49,7 @@ If an issue for the DS/Algo you wish to contribute to is not yet created, please
     - It should work well.
     - It should have proper indentation.
     - It should be well commented.
-- An issue will be merged only when it will have approvals from at-least 3 mentors. Participants can tag mentors in the comment section if any PR is missed out by some mentors.
+- An issue will be merged only when it will have approvals from at-least 2 mentors. Participants can tag mentors in the comment section if any PR is missed out by some mentors.
 - You can start working on another issue as soon as you send a PR for the previous issue you claimed.
 
 ## General guidelines / Expectations from you:

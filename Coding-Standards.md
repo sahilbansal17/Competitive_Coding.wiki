@@ -129,3 +129,5 @@ if (x && y && myFunctionThatReturnsBool()
 ## Don'ts
 - Don't use ```#include<bits/stdc++.h>``` in C++ codes. It increase compile time and does not support all compilers.
 - Don't commit any binary file. You can use .gitignore file that handles it automatically.
+- Don't send pull request from your master branch.
+Follow [Github-flow](https://help.github.com/articles/github-flow/) Otherwise your pull request will be rejected.

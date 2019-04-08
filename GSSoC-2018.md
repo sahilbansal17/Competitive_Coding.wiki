@@ -1,4 +1,4 @@
-# GSSoC
+# GSSoC 2018
 ## What to contribute?
 ### Coding Part
 - Implementation of data structures and algorithms

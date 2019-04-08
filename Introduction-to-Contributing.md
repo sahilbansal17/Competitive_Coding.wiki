@@ -2,7 +2,7 @@
 ### Coding Part
 - Implementation of data structures and algorithms
  
-### Blog [_not finalized_]
+### Blog
 - Write explanations to the problems solved including some analysis and approach to ultimately reach a better algorithm
 - Explain the implementations of the data structures/algorithms
 - Share your experience with taking part in online contests 
@@ -11,25 +11,16 @@
 ## How to contribute?
 
 ### Issues:
-- There will be separate issues for various [Data structure](https://github.com/sahilbansal17/Competitive_Coding/wiki/Data-Structures) and [Algorithm](https://github.com/sahilbansal17/Competitive_Coding/wiki/Algorithms) implementations.
-- ~Problem solutions~ are **no longer** a part of GSSoC. You can contribute for them, but it would not count towards your score.
-
-If an issue for the DS/Algo you wish to contribute to is not yet created, please write about it in Slack channel. We will create an issue for that ASAP or even you can create an issue for it yourself. We will review it and add appropriate labels.
-
-### Choosing Issues:
-- The sole purpose of the contribution should be that you _understand_, **learn** and _implement_ those Data structures and algorithms which you have not implemented before.
-- So, rather than choosing issues to get more points, please focus on the learning part and choose issues wisely.
+- Create an issue mentioning the Algorithms and Data Structures you wish to implement.
 
 ### Creating Issues:
 - Create issues with appropriate description.
 - If there can be **sub-tasks** possible, add [Task lists](https://blog.github.com/2014-04-28-task-lists-in-all-markdown-documents/) in the description.
 
 ### Taking up Issues:
-- If there are other persons who have already claimed the issue, don't worry, there is _so much to contribute to_ in this repository. Please don't spam in that issue. 
-- If no one is working on it, please comment on the issue that _I am working on this issue_.
-- If you have taken up one issue, you _cannot_ take up another issue _unless_ you **send a pull request** for the previous issue since in some cases it might take longer sometimes for the previous issue to be approved by 3 mentors. This would make sure that things are normalized for everyone.
+- Please comment on the issue that you wish to work on it. We will try to respond ASAP.
+- If there are other persons who have already claimed the issue, don't worry, there is _so much to contribute to_ in this repository. Please don't spam in that issue.
 - An issue may have some sub-tasks, each of which if independent, can be taken up by different participants.
-- If you claim an issue, you will get 2 days to send a PR. In case you fail to do so, that particular issue can be taken by any other participants. 
 
 ### More clarity on Sub-tasks:
 - Multiple people can take up different sub-tasks on an issue.
@@ -48,8 +39,6 @@ If an issue for the DS/Algo you wish to contribute to is not yet created, please
     - It should work well.
     - It should have proper indentation.
     - It should be well commented.
-- An issue will be merged only when it will have approvals from at-least 2 mentors. Participants can tag mentors in the comment section if any PR is missed out by some mentors.
-- You can start working on another issue as soon as you send a PR for the previous issue you claimed.
 
 ## General guidelines / Expectations from you:
 - Do follow the [Coding Standards](https://github.com/sahilbansal17/Competitive_Coding/wiki/Coding-Standards) as given in the Wiki page. It is very likely that your PR won’t get merged until you do that.
@@ -64,4 +53,4 @@ Again, very likely that if you have not done so, we will request you to make cha
 - Some of you, who are not much familiar with the **Fork and Pull Request workflow** and/or **if you are sending PR’s directly from your master branch** and/or if you are facing issues while **updating the master branch of your fork from upstream**, please read the README of [this repo](https://github.com/susam/gitpr).
 - Also, reference the _issue number_ in the PR’s description.
 
-If there is anything you think can be improved, let us discuss over it in the Slack channel.
+If there is anything you think can be improved, let us discuss over it in the [Gitter](https://gitter.im/Competitive-Coding/) channel.

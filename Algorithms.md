@@ -1,4 +1,4 @@
-### This list contains the algorithms that could be implemented/explained as part of GSSoC. 
+### This list contains the algorithms that could be implemented/explained.
 
 ### 1. Beginner:
 - Searching algorithms

@@ -66,6 +66,18 @@
 
 ***
 
+### [Hashing Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Hashing)
+
+***
+
+### [Stack based Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Stacks)
+
+***
+
+### [Bitmasking](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/BitMasking)
+
+***
+
 ## 2. Intermediate: 
 
 ### [Divide and Conquer algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Divide-and-Conquer)
@@ -166,20 +178,34 @@
 | Biconnected Components                   |                      | [biconnected-comp-cpp]   |                 |        |           |
 | Detect Cycle using Union Find            | [cycle-union-find-c] |                          |                 |        |           |
 
-- **String Processing**:
-  - to be updated
-- **Computational Geometry**:
-  - to be updated
+***
 
-### 4. Expert:
-- to be updated
+### String Algorithms
+
+### [String Processing](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/String-Processing)
+
+### [String Matching](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/String-Matching)
+
+***
+
+### [Computational Geometry](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Computational-Geometry)
+
+***
+
+## 4. Expert:
+
+
+***
 
 
 References: 
 1. Introduction to Algorithms (CLRS) book
-2. Competitive Programmer's Handbook by Antti Laaksonen
-3. Competitive Programming 3 by Steven Halim
-4. [CodeChef Discuss: List of DS Algo](https://discuss.codechef.com/questions/48877/data-structures-and-algorithms)
+2. [CodeChef Discuss: List of DS Algo](https://discuss.codechef.com/questions/48877/data-structures-and-algorithms)
+3. [Programming Contest Detailed Syllabus](https://discuss.codechef.com/t/programming-contest-detailed-syllabus-along-with-example-problems/17791)
+4. [CCDSAP Prepare](https://www.codechef.com/certification/data-structures-and-algorithms/prepare)
+5. [Algorithms list GFG](https://www.geeksforgeeks.org/fundamentals-of-algorithms/)
+6. Competitive Programmer's Handbook by Antti Laaksonen
+7. Competitive Programming 3 by Steven Halim
 
 [linear-search-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/linear_search.cpp
 [binary-search-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/binary_search.cpp

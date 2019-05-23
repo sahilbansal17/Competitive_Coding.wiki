@@ -1,11 +1,17 @@
-### This list contains the algorithms that could be implemented/explained.
+### This list contains the algorithms that are present in the repository or those which can be implemented/explained in blog post.
 
 ### 1. Beginner:
-- Searching algorithms
-    - Jump Search
-    - Interpolation Search
-    - Fibonacci Search
-- Sorting algorithms
+- [Searching algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Searching)
+    - [x] [Linear Search](https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/linear_search.cpp)
+    - [x] [Binary Search](https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/binary_search.cpp)
+    - [ ] Interpolation Search
+    - [ ] Fibonacci Search
+- [Sorting algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Sorting)
+    - [x] [Insertion Sort](https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/insertion_sort.cpp)
+    - [x] [Selection Sort](https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/selection_sort.cpp)
+    - [x] [Merge Sort](https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/merge_sort.cpp)
+    - [x] [Bubble Sort](https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/bubble_sort.cpp)
+    - [x] [Quick Sort](https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/Quick%20Sort.cpp)
 - **Greedy algorithms** (refer CP Handbook):
   - Scheduling
   - Tasks and deadlines

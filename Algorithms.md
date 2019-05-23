@@ -66,35 +66,106 @@
 
 ***
 
-### 2. Intermediate: 
-- **Divide and Conquer algorithms**:
-  - Counting inversions
-  - Closest pair of points
-  - Strassen's algorithm
-- **Dynamic Programming**:
-  - Max 1D range sum
-  - Max 2D range sum
-  - Longest Increasing Subsequence (LIS)
-  - 0-1 Knapsack
-  - Coin change
-  - Travelling Salesman Problem
-  - Rod cutting 
-  - Matrix Chain multiplication
-  - Edit distance
-  - Optimal binary search trees
-  - ... and a lot more!
-- **Tree algorithms**:
-  - Diameter
-- **Number-theoretic algorithms**:
-  - to be updated 
+## 2. Intermediate: 
 
-### 3. Proficient:
-- **Graph algorithms** (only the categories provided below):
-  - DFS and BFS
-  - Minimum Spanning Tree
-  - Single-source shortest paths
-  - All-pairs shortest paths
-  - Network flow
+### [Divide and Conquer algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Divide-and-Conquer)
+
+| Title                   | c | cpp                         | java | python | blog post |
+|-------------------------|---|-----------------------------|------|--------|-----------|
+| Convex Hull             |   | [convex-hull-cpp]           |      |        |           |
+| Karatsuba Algorithm     |   | [karatsuba-cpp]             |      |        |           |
+| Median Finding          |   | [median-finding-cpp]        |      |        |           |
+| Weighted Job Scheduling |   | [weighted-job-sched-dc-cpp] |      |        |           |
+| Counting Inversions     |   |                             |      |        |           |
+| Closest pair of Points  |   |                             |      |        |           |
+| Strassen's Algorithm    |   |                             |      |        |           |
+
+***
+
+### [Dynamic Programming](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Dynamic-Programming)
+
+| Title                                      | c | cpp                         | java                 | python | blog post |
+|--------------------------------------------|---|-----------------------------|----------------------|--------|-----------|
+| Fibonacci Number                           |   | [fibonacci-cpp]             |                      |        |           |
+| Max 1D Range Sum                           |   | [kadane-cpp]                |                      |        |           |
+| Max 2D Range Sum                           |   | [matrix-sum-dp-cpp]         |                      |        |           |
+| Longest Increasing Subsequence (LIS)       |   | [lis-cpp]                   |                      |        |           |
+| 0-1 Knapsack                               |   | [knapsack-dp-cpp]           |                      |        |           |
+| Coin Change                                |   |                             |                      |        |           |
+| Traveling Salesman Problem                 |   | [tsp-dp-cpp]                |                      |        |           |
+| Rod Cutting Problem                        |   | [rod-cutting-cpp]           |                      |        |           |
+| Matrix Chain Multiplication                |   |                             |                      |        |           |
+| Edit Distance Problem                      |   | [edit-distance-cpp]         |                      |        |           |
+| Optimal Binary Search Trees                |   |                             |                      |        |           |
+| Egg Dropping Puzzle                        |   |                             | [egg-dropping-java]  |        |           |
+| Goldmine Problem                           |   |                             | [goldmine-java]      |        |           |
+| Longest Bitonic Subsequence                |   |                             | [lbs-java]           |        |           |
+| Longest Common Subsequence                 |   | [lcs-cpp]                   |                      |        |           |
+| Minimum Cuts for Palindrome Partitioning   |   |                             | [mpc-java]           |        |           |
+| Maximum size square sub-matrix with all 1s |   |                             | [max-square-dp-java] |        |           |
+| Subset Sum                                 |   |                             | [subset-sum-dp-java] |        |           |
+| Weighted Job Scheduling                    |   | [weighted-job-sched-dp-cpp] |                      |        |           |
+| Minimum Cost Path                          |   | [min-cost-path-cpp]         |                      |        |           |
+| Minimum Steps to Reach 1                   |   | [min-steps-1-cpp]           |                      |        |           |
+
+***
+
+## Tree Algorithms
+
+### [Binary Tree](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Trees/Binary%20tree)
+ 
+| Title                                         | c | cpp | java                  | python | blog post |
+|-----------------------------------------------|---|-----|-----------------------|--------|-----------|
+| Diameter of Tree                              |   |     |                       |        |           |
+| Nodes at a distance k                         |   |     | [k-far-java]          |        |           |
+| Lowest Common Ancestor                        |   |     | [lca-java]            |        |           |
+| All root to leaf with sum of node values as k |   |     | [root-to-leaf-k-java] |        |           |
+| Check if binary tree is BST                   |   |     | [is-bst-java]         |        |           |
+| Cousins of a node                             |   |     | [cousin-nodes-java]   |        |           |
+| Top view of a binary tree                     |   |     | [top-view-java]       |        |           |
+| Vertical view of a binary tree                |   |     | [vertical-view-java]  |        |           |
+
+***
+
+### [Number Theory](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Number-Theory)
+
+| Title                       | c | cpp                | java                     | python | blog post |
+|-----------------------------|---|--------------------|--------------------------|--------|-----------|
+| Fibonacci Sum               |   | [fib-sum-cpp]      |                          |        |           |
+| Greatest Common Divisor     |   | [gcd-cpp]          |                          |        |           |
+| nCr modulo Prime            |   | [ncr-mod-p-cpp]    |                          |        |           |
+| Power function              |   | [power-cpp]        |                          |        |           |
+| Sieve of Eratosthenes       |   | [sieve-cpp]        |                          |        |           |
+| Fermat Primality Test       |   | [fermat-cpp]       |                          |        |           |
+| Miller Rabin Primality Test |   | [miller-rabin-cpp] |                          |        |           |
+| Range Query Problem         |   |                    | [range-query-maths-java] |        |           |
+
+***
+
+## 3. Proficient:
+
+### [Graph Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs)
+
+| Title                                    | c                    | cpp                      | java            | python | blog post |
+|------------------------------------------|----------------------|--------------------------|-----------------|--------|-----------|
+| Breadth First Search                     |                      | [bfs-cpp]                |                 |        |           |
+| Depth First Search                       |                      | [dfs-cpp]                |                 |        |           |
+| Topological Sorting                      |                      | [top-sort-cpp]           |                 |        |           |
+| Bipartite Graph Checking                 |                      | [bipartite-cpp]          |                 |        |           |
+| Dijkstra's Algorithm                     |                      | [dijkstra-cpp]           | [dijsktra-java] |        |           |
+| Bellman Ford's Algorithm                 | [bellman-c]          | [bellman-cpp]            |                 |        |           |
+| Floyd-Warshall-Algorithm                 | [floyd-c]            | [floyd-cpp]              |                 |        |           |
+| Johnson Algorithm                        |                      | [johnson-cpp]            |                 |        |           |
+| Prim's Minimum Spanning Tree             |                      | [prim-cpp]               |                 |        |           |
+| Kruskal's Minimum Spanning Tree          |                      | [kruskal-cpp]            |                 |        |           |
+| Boruvka's Minimum Spanning Tree          |                      | [boruvka-cpp]            |                 |        |           |
+| Kosaraju's Strongly Connected Components |                      | [kosaraju-cpp]           |                 |        |           |
+| Tarjan's Strongly Connected Components   |                      | [tarjan-cpp]             |                 |        |           |
+| Articulation Points                      |                      | [articulation-point-cpp] |                 |        |           |
+| Biconnected Graph Checking               |                      | [biconnected-graph-cpp]  |                 |        |           |
+| Biconnected Components                   |                      | [biconnected-comp-cpp]   |                 |        |           |
+| Detect Cycle using Union Find            | [cycle-union-find-c] |                          |                 |        |           |
+
 - **String Processing**:
   - to be updated
 - **Computational Geometry**:
@@ -140,3 +211,65 @@ References:
 [power-set-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Recursion/PowerSet.cpp
 [subset-sum-k-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Recursion/retur_subset_sum_to_K.cpp
 [replace-pi-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Recursion/Replace_pi%20_(recursive).cpp
+
+[convex-hull-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/convex_hull.cpp 
+[karatsuba-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/karatsuba_fast_multiplication.cpp
+[median-finding-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/median_finding.cpp
+[weighted-job-sched-dc-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/weighted_job_scheduling.cpp
+
+[fibonacci-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/fibonacci.cpp
+[kadane-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/Kadane%20Algorithm.cpp
+[matrix-sum-dp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/matrix_sum_query.cpp
+[lis-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/longest_increasing_subsequence.cpp
+[knapsack-dp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/modified_knapsack.cpp
+[tsp-dp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/travelling_salesman.cpp
+[rod-cutting-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/rod_cutting.cpp
+[edit-distance-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/min_steps_to_converts_one_sting_to_other.cpp
+[egg-dropping-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/EggDroppingPuzzle.java
+[goldmine-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/Goldmine.java
+[lbs-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/LBS.java
+[lcs-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/LCS.cpp 
+[mpc-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/MPC.java
+[max-square-dp-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/MaxSquareSubmatrix.java
+[subset-sum-dp-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/SubsetSum.java
+[weighted-job-sched-dp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/Weighted_Job_Scheduling.cpp
+[min-cost-path-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/min_cost_path.cpp
+[min-steps-1-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/min_steps_to_1.cpp
+
+[k-far-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Trees/Binary%20tree/KFar.java
+[lca-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Trees/Binary%20tree/LCA.java
+[root-to-leaf-k-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Trees/Binary%20tree/RootToLeaf.java
+[is-bst-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Trees/Binary%20tree/isBST.java
+[cousin-nodes-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Trees/Binary%20tree/printCousins.java
+[top-view-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Trees/Binary%20tree/topView.java
+[vertical-view-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Trees/Binary%20tree/verticalPrint.java
+
+[fib-sum-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/fibonacci_sum.cpp
+[gcd-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/greatest_common_divisor.cpp
+[ncr-mod-p-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/ncr_modulo_p.cpp
+[power-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/power.cpp
+[sieve-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/sieve_of_eratosthenes.cpp
+[fermat-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/Primality-Tests/fermat.cpp
+[miller-rabin-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/Primality-Tests/miller_rabin.cpp
+[range-query-maths-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/Range%20Queries/RangeQuery.java
+
+[bfs-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs/Breadth-First-Search
+[dfs-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs/Depth-First-Search
+[top-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs/Topological-sorting
+[bipartite-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs/Bipartite-Graph
+[dijkstra-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Dijkstra/dijkstra.cpp
+[bellman-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Bellman-Ford/bellman_ford.cpp
+[floyd-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Floyd-Warshall/floyd_warshall.cpp
+[johnson-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Johnson-Algorithm/johnson_shortest_path.cpp
+[prim-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/MST/prim_adj_list_2.cpp
+[kruskal-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/MST/kruskal_adj_list.cpp
+[boruvka-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/MST/boruvkas_adj_list.cpp
+[kosaraju-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Connectivity/scc_kosaraju.cpp
+[tarjan-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Connectivity/scc_tarjan.cpp
+[articulation-point-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Articulation-Points/articulation_adj_matrix.cpp
+[biconnected-graph-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Articulation-Points/biconnected_graph.cpp
+[biconnected-comp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Articulation-Points/biconnected_components.cpp
+[bellman-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Bellman-Ford/bellman_ford.c
+[floyd-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Floyd-Warshall/floyd_warshall.c
+[dijsktra-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Dijkstra/GraphController.java
+[cycle-union-find-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/DetectCycleUnionFind.c

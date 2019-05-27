@@ -11,6 +11,9 @@
 | Binary Search        | [binary-search-cpp] |      |        |           |
 | Interpolation Search |                     |      |        |           |
 | Fibonacci Search     |                     |      |        |           |
+| Exponential Search   |                     |      |        |           |
+| Jump Search          |                     |      |        |           |
+| Binary Search STL    |                     |      |        |           |
 
 ***
 
@@ -28,7 +31,7 @@
 | Bucket Sort    |               | [bucket-sort-cpp]    |                  |        |           |
 | Counting Sort  |               | [counting-sort-cpp]  |                  |        |           |
 | Radix Sort     |               | [radix-sort-cpp]     |                  |        |           |
-
+| Sort in STL    |               |                      |                  |        |           |
 ***
 
 ### [Greedy Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Greedy)
@@ -40,6 +43,8 @@
 | Knapsack Greedy     | [knapsack-greedy-c] |                          |                    |        |           |
 | Kruskal's Algorithm |                     | [kruskal-cpp]            |                    |        |           |
 | Coin Change Greedy  |                     |                          | [coin-change-java] |        |           |
+| Egyptian fraction   |                     |                          |                    |        |           |
+| Job-sequencing      |                     |                          |                    |        |           |
 
 ***
 
@@ -63,6 +68,11 @@
 | Tower of Hanoi |   | [tower-of-hanoi-cpp] |                   |        |           |
 | N Queen's      |   | [n-queen-cpp]        |                   |        |           |
 | Permutations   |   | [permutation-cpp]    |                   |        |           |
+| Tug of War     |   |                      |                   |        |           |
+| Knight's Tour  |   |                      |                   |        |           |
+| Rat in a maze  |   |                      |                   |        |           |
+| Hamiltonian    |   |                      |                   |        |           |
+| Cryptarithmetic|   |                      |                   |        |           |
 
 ***
 

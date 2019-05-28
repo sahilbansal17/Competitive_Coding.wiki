@@ -74,44 +74,65 @@
 
 ### 2. Intermediate
 
-### Tree related Data Structures
+## Tree related Data Structures
 
-- **Binary Tree and BST**
-  1. Insertion, Deletion, Traversal, Search
-  2. LCA, Construction, Height related operations
-  3. STL implementation of Height-Balanced trees (Set and Map)
+### Binary Trees, BST, Generic Trees
 
-***
-
-- **Heap**
-  1. Insertion, Deletion, Traversal
-  2. Construction 
-  3. Heap-sort
-  4. Use as Priority Queue ADT and it's STL implementation (priority_queue)
-
-***
-
-- **Disjoint Set Union**
-  1. Operations
-  2. Use in Graphs and related problems
-  3. Path compression and Union by rank
-  4. Complexity analysis (Advanced)
+| Title                                                         | c | cpp                         | java                | python | blog post |
+|---------------------------------------------------------------|---|-----------------------------|---------------------|--------|-----------|
+| Construct binary tree from traversal                          |   | [construct-binary-tree-cpp] |                     |        |           |
+| Diameter of binary tree                                       |   | [dia-btree-cpp]             |                     |        |           |
+| Generic Tree implementation                                   |   | [generic-tree-cpp]          | [generic-tree-java] |        |           |
+| Binary Search Tree implementation                             |   | [bst-cpp]                   |                     |        |           |
+| Convert linked list to BST                                    |   | [ll-to-bst-cpp]             |                     |        |           |
+| Largest BST in a binary tree                                  |   | [largest-bst-cpp]           |                     |        |           |
+| Morris traversal of a tree                                    |   | [morris-traversal-cpp]      |                     |        |           |
+| Check whether two n-ary trees are mirrors                     |   | [check-nary-trees]          |                     |        |           |
+| STL map (C++)                                                 |   | [stl-map]                   |                     |        |           |
+| STL set (C++)                                                 |   | [stl-set]                   |                     |        |           |
+| Check subtree of a tree                                       |   | [check-subtree-cpp]         |                     |        |           |
+| Least Common Ancestor algorithms (Naive, Binary Lifting, RMQ) |   | [lca-algos-cpp]             |                     |        |           |
 
 ***
 
-- **Segment Tree**
-  1. Basics
-  2. Complexity analysis
+### Heaps
+
+| Title                         | c | cpp               | java | python | blog post |
+|-------------------------------|---|-------------------|------|--------|-----------|
+| Heap Implementation           |   | [heap-cpp]        |      |        |           |
+| STL priority queue (max heap) |   | [stl-pq-max]      |      |        |           |
+| STL priority queue (min heap) |   | [stl-pq-min]      |      |        |           |
+| Merge two heaps               |   | [merge-heaps-cpp] |      |        |           |
 
 ***
 
-#### Graphs
-  1. Construction: List and Matrix
-  2. Basics of Graph theory (Notation, Terminology)
-  3. Traversal
-  4. Complexity analysis
+### Disjoint Set Union
 
-#### Additional features in C++ :
+| Title                             | c | cpp | java | python | blog post |
+|-----------------------------------|---|-----|------|--------|-----------|
+| Disjoint Set Union implementation |   |     |      |        |           |
+
+***
+
+### Segment Trees
+
+| Title                            | c | cpp            | java | python | blog post |
+|----------------------------------|---|----------------|------|--------|-----------|
+| Segment Tree implementation      |   | [seg-tree-cpp] |      |        |           |
+| Lazy Propagation in Segment Tree |   | [seg-lazy-cpp] |      |        |           |
+
+***
+
+### Tries
+
+| Title                         | c | cpp                         | java | python | blog post |
+|-------------------------------|---|-----------------------------|------|--------|-----------|
+| Trie implementation           |   | [trie-cpp]                  |      |        |           |
+| Pattern matching with trie DS |   | [pattern-matching-trie-cpp] |      |        |           |
+
+***
+
+### Additional features in C++ :
 - Iterators and ranges
 - Policy-based data structures
 
@@ -119,7 +140,6 @@
 
 ### 3. Advanced (Not a priority for those studying for Interns/Placements):
 
-- Tries
 - Binary Indexed Trees
 - Interval Tree
 - Suffix Array
@@ -180,3 +200,28 @@ References:
 [max-pq-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Queues/max_priority_queue.cpp
 [min-pq-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Queues/min_priority_queue.cpp
 [stl-pq]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Queues/stl_priority_queue.cpp
+
+[construct-binary-tree-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/constructing_binary_tree_from_traversal.cpp
+[dia-btree-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/diameter_binary_tree.cpp
+[generic-tree-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/generic_tree.cpp
+[bst-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/BST_insert-traverse-search-delete.cpp
+[ll-to-bst-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/list_to_BST.cpp
+[largest-bst-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/largest_BST.cpp
+[morris-traversal-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/morris_traversal.cpp
+[check-nary-trees]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/mirrors.cpp
+[stl-map]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/stl_map.cpp
+[stl-set]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/stl_set.cpp
+[check-subtree-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/subtree_checker.cpp
+[lca-algos-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Data%20Structures/Trees/LCA
+[generic-tree-java]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Data%20Structures/Trees/Generic%20Tree
+
+[heap-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Heaps/heap.cpp
+[stl-pq-max]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Heaps/stl_priority_queue.cpp
+[stl-pq-min]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Heaps/stl_priority_queue_minHeap.cpp
+[merge-heaps-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Heaps/merging_two_heaps.cpp
+
+[seg-tree-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/SegmentTree/SegmentTree.cpp
+[seg-lazy-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/SegmentTree/LazyPropagation.cpp
+
+[trie-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trie/trie.cpp
+[pattern-matching-trie-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trie/pattern_matching_with_Trie_DS.cpp

@@ -4,7 +4,7 @@
 
 ### 1. Beginner:
 
-#### Arrays and Lists; operations & related DS
+### Arrays and Lists; operations & related DS
 - **Array (Both sorted and unsorted)** 
 
 | Title                                   | c | cpp                  | java | python | blog post |
@@ -35,23 +35,47 @@
 
 ***
 
-- **Stack**
-  1. Push, Pop
-  2. Stack reversal and sorting
-  3. STL implementation
+### Stacks
+
+| Title                                                  | c | cpp                    | java | python | blog post |
+|--------------------------------------------------------|---|------------------------|------|--------|-----------|
+| Stack using arrays                                     |   | [stack-array-cpp]      |      |        |           |
+| Stack using linked lists                               |   | [stack-ll-cpp]         |      |        |           |
+| STL stack (C++)                                        |   | [stl-stack]            |      |        |           |
+| Infix to Postfix converstion                           |   | [infix-to-postfix-cpp] |      |        |           |
+| Implement Stack using queues                           |   |                        |      |        |           |
+| Stack that supports getMin in O(1) time and O(1) space |   |                        |      |        |           |
 
 ***
 
-- **Queue**
-  1. Push, Pop
-  2. Dequeues and Circular Queues
-  3. STL implementation
+### Queues
+
+| Title                             | c | cpp               | java | python | blog post |
+|-----------------------------------|---|-------------------|------|--------|-----------|
+| Queue using arrays                |   | [queue-array-cpp] |      |        |           |
+| Queue using linked lists          |   | [queue-ll-cpp]    |      |        |           |
+| STL queue (C++)                   |   | [stl-queue]       |      |        |           |
+| Implement queue using stacks      |   |                   |      |        |           |
+| Circular queue implementation     |   |                   |      |        |           |
+| Doubly ended queue implementation |   |                   |      |        |           |
+| Max Priority Queue                |   | [max-pq-cpp]      |      |        |           |
+| Min Priority Queue                |   | [min-pq-cpp]      |      |        |           |
+| STL priority queue (C++)          |   | [stl-pq]          |      |        |           |
+
+***
+
+### Hashing
+
+| Title                     | c | cpp           | java | python | blog post |
+|---------------------------|---|---------------|------|--------|-----------|
+| Implementation of HashMap |   | [hashmap-cpp] |      |        |           |
 
 ***
 
 ### 2. Intermediate
 
-#### Tree related DS
+### Tree related Data Structures
+
 - **Binary Tree and BST**
   1. Insertion, Deletion, Traversal, Search
   2. LCA, Construction, Height related operations
@@ -142,3 +166,17 @@ References:
 [ll-palindrome-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Linked-Lists/Palindrome.java
 [intersection-ll-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Linked-Lists/Intersection.java
 [delete-middle-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Linked-Lists/DeleteMiddleNode.java
+
+[hashmap-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/HashMap/hashmap_implementation.cpp
+
+[stack-array-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Stacks/stack_using_arrays.cpp
+[stack-ll-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Stacks/stack_using_linked_list.cpp
+[stl-stack]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Stacks/stl_stack.cpp
+[infix-to-postfix-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Stacks/infix_to_postfix_Evaluate.cpp
+
+[queue-array-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Queues/QueueUsingArray.cpp
+[queue-ll-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Queues/QueueUsingLinkedList.cpp
+[stl-queue]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Queues/stl_queue.cpp
+[max-pq-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Queues/max_priority_queue.cpp
+[min-pq-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Queues/min_priority_queue.cpp
+[stl-pq]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Queues/stl_priority_queue.cpp

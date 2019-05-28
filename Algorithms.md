@@ -358,3 +358,22 @@ References:
 [floyd-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Floyd-Warshall/floyd_warshall.c
 [dijsktra-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Dijkstra/GraphController.java
 [cycle-union-find-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/DetectCycleUnionFind.c
+
+[cuckoo-hashing]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Hashing/cuckoo_hashing.cpp
+
+[bal-parenthesis]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Stacks/balanced_parenthesis.cpp
+
+[count-setbits-all]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/BitMasking/count_total_set_bits_to_n.cpp
+[modular-exp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/BitMasking/fast_exponentiation_modulo.cpp
+
+[subsequences-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/String-Processing/Subsequences.java
+[longest-repeated-subseq-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/String-Processing/LongestRepeatedSubsequence.java	
+[edit-distance-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/String-Processing/EditDistance.java	
+
+[naive-string-search-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/String-Matching/NAIVE_STRING_SEARCHING.cpp
+[kmp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/String-Matching/KMP.cpp
+[robin-karp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/String-Matching/Rabin-Karp.cpp
+	
+[orientation-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Computational-Geometry/Lines/orienatation_3_points.cpp	
+[line-seg-intersect-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Computational-Geometry/Lines/line_segments_intersection.cpp	
+[convex-jarvis-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Computational-Geometry/Convex-Hull/convex_hull_jarvis.cpp

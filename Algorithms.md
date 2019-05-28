@@ -78,13 +78,36 @@
 
 ### [Hashing Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Hashing)
 
+| Title                                      | c | cpp              | java | python | blog post |
+|--------------------------------------------|---|------------------|------|--------|-----------|
+| Cuckoo Hashing                             |   | [cuckoo-hashing] |      |        |           |
+| Union and Intersection of two linked lists |   |                  |      |        |           |
+| Count maximum no. of points on same line   |   |                  |      |        |           |
+| Find pairs in array whose modulo is K      |   |                  |      |        |           |
+| Clone a binary tree with random pointers   |   |                  |      |        |           |
+
 ***
 
 ### [Stack based Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Stacks)
 
+| Title                                                                   | c | cpp               | java | python | blog post |
+|-------------------------------------------------------------------------|---|-------------------|------|--------|-----------|
+| Balanced Parenthesis Problems                                           |   | [bal-parenthesis] |      |        |           |
+| Prefix, Postfix, Infix conversions                                      |   |                   |      |        |           |
+| Next greater element problem                                            |   |                   |      |        |           |
+| Reverse and Sorting of a stack                                          |   |                   |      |        |           |
+| Find maximum difference between nearest left and right smaller elements |   |                   |      |        |           |
+
 ***
 
 ### [Bitmasking](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/BitMasking)
+
+| Title                                           | c | cpp                 | java | python | blog post |
+|-------------------------------------------------|---|---------------------|------|--------|-----------|
+| Count total set bits in all numbers from 1 to n |   | [count-setbits-all] |      |        |           |
+| Modular fast exponentiation                     |   | [modular-exp]       |      |        |           |
+| Smallest power of 2 greater than or equal to n  |   |                     |      |        |           |
+| Program for all bitwise tricks                  |   |                     |      |        |           |
 
 ***
 
@@ -194,11 +217,37 @@
 
 ### [String Processing](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/String-Processing)
 
+| Title                                             | c | cpp | java                           | python | blog post |
+|---------------------------------------------------|---|-----|--------------------------------|--------|-----------|
+| Find all subsequences                             |   |     | [subsequences-java]            |        |           |
+| Longest Repeated Subsequence                      |   |     | [longest-repeated-subseq-java] |        |           |
+| Edit Distance Problem                             |   |     | [edit-distance-java]           |        |           |
+| Anagram Substring Search                          |   |     |                                |        |           |
+| Longest Palindromic Substring                     |   |     |                                |        |           |
+| Palindrome pair in an array of words (or strings) |   |     |                                |        |           |
+| Lexicographically minimum string rotation         |   |     |                                |        |           |
+
 ### [String Matching](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/String-Matching)
+
+| Title                        | c | cpp                       | java | python | blog post |
+|------------------------------|---|---------------------------|------|--------|-----------|
+| Naive String Searching       |   | [naive-string-search-cpp] |      |        |           |
+| Knuth-Morris-Pratt Algorithm |   | [kmp-cpp]                 |      |        |           |
+| Robin Karp Algorithm         |   | [robin-karp-cpp]          |      |        |           |
+| Boyer Moore Algorithm        |   |                           |      |        |           |
+| Z Algorithm                  |   |                           |      |        |           |
+| Suffix Array                 |   |                           |      |        |           |
 
 ***
 
 ### [Computational Geometry](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Computational-Geometry)
+
+| Title                                 | c | cpp                      | java | python | blog post |
+|---------------------------------------|---|--------------------------|------|--------|-----------|
+| Find orientation of 3 points          |   | [orientation-cpp]        |      |        |           |
+| Check if two lines segments intersect |   | [line-seg-intersect-cpp] |      |        |           |
+| Convex Hull Jarvis algorithm          |   | [convex-jarvis-cpp]      |      |        |           |
+| Convex Hull Graham Scan algorithm     |   |                          |      |        |           |
 
 ***
 

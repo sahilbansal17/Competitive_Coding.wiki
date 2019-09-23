@@ -122,7 +122,7 @@
 | Median Finding          |   | [median-finding-cpp]        |      |        |           |
 | Weighted Job Scheduling |   | [weighted-job-sched-dc-cpp] |      |        |           |
 | Counting Inversions     |   |                             |      |        |           |
-| Closest pair of Points  |   | [closest-pair-of-points-cpp]|      |        |           |
+| Closest pair of Points  |   | [closest-pair-of-points-cpp] |      |        |           |
 | Strassen's Algorithm    |   |                             |      |        |           |
 
 ***

@@ -140,12 +140,14 @@
 
 ### 3. Advanced (Not a priority for those studying for Interns/Placements):
 
-- Binary Indexed Trees
-- Interval Tree
-- Suffix Array
-- Sparse Table
-- Suffix Automaton
-- Suffix Tree
+| Title                         | c | cpp                         | java | python | blog post |
+|-------------------------------|---|-----------------------------|------|--------|-----------|
+| Binary Indexed Trees          |   | [bit-cpp]                   |      |        |           |
+| Interval Tree                 |   |                             |      |        |           |
+| Suffix Array                  |   |                             |      |        |           |
+| Sparse Table                  |   |                             |      |        |           |
+| Suffix Automation             |   |                             |      |        |           |
+| Suffix Tree                   |   |                             |      |        |           |
 
 ***
 
@@ -225,3 +227,5 @@ References:
 
 [trie-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trie/trie.cpp
 [pattern-matching-trie-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trie/pattern_matching_with_Trie_DS.cpp
+
+[bit-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/BinaryIndexedTree/binary-indexed-tree.cpp

@@ -7,12 +7,12 @@
 
 | Title                | cpp                 | java | python | blog post |
 |----------------------|---------------------|------|--------|-----------|
-| Linear Search        | [linear-search-cpp] |      |        |           |
-| Binary Search        | [binary-search-cpp] |      |        |           |
-| Interpolation Search |                     |      |        |           |
+| Linear Search        | [linear-search-cpp] |      | [linear-search-py]       |           |
+| Binary Search        | [binary-search-cpp] |      | [binary-search-py]       |           |
+| Interpolation Search |                     |      | [interpolation-search-py]       |           |
 | Fibonacci Search     |                     |      |        |           |
-| Exponential Search   |                     |      |        |           |
-| Jump Search          |                     |      |        |           |
+| Exponential Search   |                     |      | [exponential-search-py]       |           |
+| Jump Search          |                     |      | [jump-search-py]       |           |
 | Binary Search STL    |                     |      |        |           |
 
 ***
@@ -268,6 +268,11 @@ References:
 
 [linear-search-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/linear_search.cpp
 [binary-search-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/binary_search.cpp
+[linear-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/linear_search.py
+[binary-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/binary_search.py
+[exponential-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/exponential_search.py
+[interpolation-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/interpolation_search.py
+[jump-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/jump_search.py
 
 [insertion-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/insertion_sort.cpp
 [bubble-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/bubble_sort.cpp

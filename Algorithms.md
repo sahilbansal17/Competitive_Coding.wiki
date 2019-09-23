@@ -122,7 +122,7 @@
 | Median Finding          |   | [median-finding-cpp]        |      |        |           |
 | Weighted Job Scheduling |   | [weighted-job-sched-dc-cpp] |      |        |           |
 | Counting Inversions     |   |                             |      |        |           |
-| Closest pair of Points  |   | [closest-pair-of-points-cpp] |      |        |           |
+| Closest pair of Points  |   | [closest-pair-of-points-cpp]|      |        |           |
 | Strassen's Algorithm    |   |                             |      |        |           |
 
 ***
@@ -301,6 +301,7 @@ References:
 [karatsuba-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/karatsuba_fast_multiplication.cpp
 [median-finding-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/median_finding.cpp
 [weighted-job-sched-dc-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/weighted_job_scheduling.cpp
+[closest-pair-of-points-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/closest_pair_of_points.cpp
 
 [fibonacci-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/fibonacci.cpp
 [kadane-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/Kadane%20Algorithm.cpp

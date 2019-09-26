@@ -193,9 +193,9 @@
 
 | Title                                    | c                    | cpp                      | java            | python | blog post |
 |------------------------------------------|----------------------|--------------------------|-----------------|--------|-----------|
-| Breadth First Search                     |                      | [bfs-cpp]                |                 |        |           |
-| Depth First Search                       |                      | [dfs-cpp]                |                 |        |           |
-| Topological Sorting                      |                      | [top-sort-cpp]           |                 |        |           |
+| Breadth First Search                     |                      | [bfs-cpp]                |                 |  [bfs-py]      |           |
+| Depth First Search                       |                      | [dfs-cpp]                |                 | [dfs-py]       |           |
+| Topological Sorting                      |                      | [top-sort-cpp]           |                 | [top-sort-py]        |           |
 | Bipartite Graph Checking                 |                      | [bipartite-cpp]          |                 |        |           |
 | Dijkstra's Algorithm                     |                      | [dijkstra-cpp]           | [dijsktra-java] |        |           |
 | Bellman Ford's Algorithm                 | [bellman-c]          | [bellman-cpp]            |                 |        |           |
@@ -344,9 +344,13 @@ References:
 [miller-rabin-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/Primality-Tests/miller_rabin.cpp
 [range-query-maths-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/Range%20Queries/RangeQuery.java
 
+
 [bfs-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs/Breadth-First-Search
+[bfs-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Breadth-First-Search/bfs.py
 [dfs-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs/Depth-First-Search
+[dfs-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Depth-First-Search/dfs.py
 [top-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs/Topological-sorting
+[top-sort-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Topological-sorting/topological_sort.py
 [bipartite-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs/Bipartite-Graph
 [dijkstra-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Dijkstra/dijkstra.cpp
 [bellman-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Bellman-Ford/bellman_ford.cpp

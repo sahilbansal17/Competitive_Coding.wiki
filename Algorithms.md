@@ -21,8 +21,8 @@
 
 | Title          | c             | cpp                  | java             | python | blog post |
 |----------------|---------------|----------------------|------------------|--------|-----------|
-| Insertion Sort |               | [insertion-sort-cpp] |                  |        |           |
-| Bubble Sort    |               | [bubble-sort-cpp]    |                  |        |           |
+| Insertion Sort |               | [insertion-sort-cpp] |                  | [insertion-sort-py]        |           |
+| Bubble Sort    |               | [bubble-sort-cpp]    |                  | [bubble-sort-py]       |           |
 | Selection Sort |               | [selection-sort-cpp] |                  |        |           |
 | Heap Sort      | [heap-sort-c] |                      |                  |        |           |
 | Merge Sort     |               | [merge-sort-cpp]     |                  |        |           |
@@ -275,7 +275,9 @@ References:
 [jump-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/jump_search.py
 
 [insertion-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/insertion_sort.cpp
+[insertion-sort-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/insertion_sort.py
 [bubble-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/bubble_sort.cpp
+[bubble-sort-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/bubble_sort.py
 [selection-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/selection_sort.cpp
 [heap-sort-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/heap_sort.c
 [merge-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/merge_sort.cpp

@@ -92,7 +92,7 @@
 
 | Title                                                                   | c | cpp               | java | python | blog post |
 |-------------------------------------------------------------------------|---|-------------------|------|--------|-----------|
-| Balanced Parenthesis Problems                                           |   | [bal-parenthesis] |      |        |           |
+| Balanced Parenthesis Problems                                           |   | [bal-parenthesis] |      | [bal-parenthesis-py] |           |
 | Prefix, Postfix, Infix conversions                                      |   |                   |      |        |           |
 | Next greater element problem                                            |   |                   |      |        |           |
 | Reverse and Sorting of a stack                                          |   |                   |      |        |           |
@@ -374,6 +374,7 @@ References:
 [cuckoo-hashing]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Hashing/cuckoo_hashing.cpp
 
 [bal-parenthesis]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Stacks/balanced_parenthesis.cpp
+[bal-parenthesis-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Stacks/Python/balanced_paranthesis.py
 
 [count-setbits-all]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/BitMasking/count_total_set_bits_to_n.cpp
 [modular-exp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/BitMasking/fast_exponentiation_modulo.cpp

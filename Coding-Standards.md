@@ -1,3 +1,11 @@
+# Important
+Please follow the following style guides for the 3 main languages:
+
+Java - [Google's Java Style Guide](https://google.github.io/styleguide/javaguide.html)
+
+C++ - [Google's C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
+
+Python - [Google's Python Style Guide](http://google.github.io/styleguide/pyguide.html)
 
 ## Program Structure 
 - Every program file should have a short description of the program in comments, what is does and how it works.

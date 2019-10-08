@@ -1,3 +1,6 @@
+# Important: Please don't copy code from anywhere
+We really want you to work on the issues yourself, rather than taking up the code from somewhere and pasting it here. So, please **DON'T PLAGIARIZE**, if we find out, then your PR can be marked as invalid.
+
 ## What to contribute?
 ### Coding Part
 - Implementation of data structures and algorithms

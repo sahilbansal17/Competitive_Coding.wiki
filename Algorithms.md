@@ -43,7 +43,7 @@
 | Knapsack Greedy     | [knapsack-greedy-c] |                          |                    |        |           |
 | Kruskal's Algorithm |                     | [kruskal-cpp]            |                    |        |           |
 | Coin Change Greedy  |                     |                          | [coin-change-java] |        |           |
-| Egyptian fraction   |                     |                          |                    |        |           |
+| Egyptian fraction   |                     | [egyptian-fractions-cpp] |                    | [egyptian-fractions-py]        |           |
 | Job-sequencing      |                     |                          |                    |        |           |
 
 ***
@@ -66,7 +66,7 @@
 | CrossWord      |   |                      | [cross-word-java] |        |           |
 | Sudoku         |   |                      | [sudoku-java]     |        |           |
 | Tower of Hanoi |   | [tower-of-hanoi-cpp] |                   |        |           |
-| N Queen's      |   | [n-queen-cpp]        |                   |        |           |
+| N Queen's      |   | [n-queen-cpp]        |                   | [n-queen-py]      |           |
 | Permutations   |   | [permutation-cpp]    |                   |        |           |
 | Tug of War     |   |                      |                   |        |           |
 | Knight's Tour  |   |                      |                   |        |           |
@@ -122,7 +122,7 @@
 | Median Finding          |   | [median-finding-cpp]        |      |        |           |
 | Weighted Job Scheduling |   | [weighted-job-sched-dc-cpp] |      |        |           |
 | Counting Inversions     |   |                             |      |        |           |
-| Closest pair of Points  |   | [closest-pair-of-points-cpp]|      |        |           |
+| Closest pair of Points  |   | [closest-pair-of-points-cpp]|      | [closest-pair-of-points-py]       |           |
 | Strassen's Algorithm    |   |                             |      |        |           |
 
 ***
@@ -288,6 +288,8 @@ References:
 [radix-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/radix_sort.cpp
 
 [activity-selection-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Greedy/Activity_Selection.cpp
+[egyptian-fractions-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Greedy/egyptian-fractions.cpp
+[egyptian-fractions-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Greedy/egyptian-fractions.py
 [huffman-coding-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Greedy/Huffman_Coding.cpp
 [knapsack-greedy-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Greedy/knapsack.c
 [kruskal-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Greedy/Kruskal.cpp
@@ -296,7 +298,8 @@ References:
 [cross-word-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Backtracking/CrossWord.java
 [sudoku-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Backtracking/Sudoku.java
 [tower-of-hanoi-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Backtracking/tower_of_hanoi_modified_recursive.cpp
-[n-queen-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Backtracking/nqueen.cpp
+[n-queen-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Backtracking/efficient_nqueen.cpp
+[n-queen-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Backtracking/nqueen.py
 [permutation-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Backtracking/permutation.cpp
 
 [chess-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Recursion/Chess.java
@@ -309,6 +312,7 @@ References:
 [median-finding-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/median_finding.cpp
 [weighted-job-sched-dc-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/weighted_job_scheduling.cpp
 [closest-pair-of-points-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/closest_pair_of_points.cpp
+[closest-pair-of-points-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/closest-pair-of-points.py
 
 [fibonacci-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/fibonacci.cpp
 [kadane-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/Kadane%20Algorithm.cpp

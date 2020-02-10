@@ -195,7 +195,7 @@
 |------------------------------------------|----------------------|--------------------------|-----------------|--------|-----------|
 | Breadth First Search                     |                      | [bfs-cpp]                |                 |  [bfs-py]      |           |
 | Depth First Search                       |                      | [dfs-cpp]                |                 | [dfs-py]       |           |
-| Iterative deepening depth first search   |                      | [iddfs-cpp]              |                 | [iddfps-py] |        |
+| Iterative deepening depth first search   |                      | [iddfs-cpp]              |                 | [iddfs-py] |        |
 | Topological Sorting                      |                      | [top-sort-cpp]           |                 | [top-sort-py]        |           |
 | Bipartite Graph Checking                 |                      | [bipartite-cpp]          |                 | [bipartite-py]       |           |
 | Dijkstra's Algorithm                     |                      | [dijkstra-cpp]           | [dijsktra-java] |        |           |

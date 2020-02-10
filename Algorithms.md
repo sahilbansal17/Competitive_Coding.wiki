@@ -195,8 +195,9 @@
 |------------------------------------------|----------------------|--------------------------|-----------------|--------|-----------|
 | Breadth First Search                     |                      | [bfs-cpp]                |                 |  [bfs-py]      |           |
 | Depth First Search                       |                      | [dfs-cpp]                |                 | [dfs-py]       |           |
+| Iterative deepening depth first search   |                      | [iddfs-cpp]              |                 | [iddfps-py] |        |
 | Topological Sorting                      |                      | [top-sort-cpp]           |                 | [top-sort-py]        |           |
-| Bipartite Graph Checking                 |                      | [bipartite-cpp]          |                 |        |           |
+| Bipartite Graph Checking                 |                      | [bipartite-cpp]          |                 | [bipartite-py]       |           |
 | Dijkstra's Algorithm                     |                      | [dijkstra-cpp]           | [dijsktra-java] |        |           |
 | Bellman Ford's Algorithm                 | [bellman-c]          | [bellman-cpp]            |                 |        |           |
 | Floyd-Warshall-Algorithm                 | [floyd-c]            | [floyd-cpp]              |                 |        |           |
@@ -355,9 +356,12 @@ References:
 [bfs-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Breadth-First-Search/bfs.py
 [dfs-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs/Depth-First-Search
 [dfs-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Depth-First-Search/dfs.py
+[iddfs-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Depth-First-Search/iddfs.cpp
+[iddfs-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Depth-First-Search/iddfs.py
 [top-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs/Topological-sorting
 [top-sort-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Topological-sorting/topological_sort.py
 [bipartite-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs/Bipartite-Graph
+[bipartite-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Bipartite-Graph/bipartite.py
 [dijkstra-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Dijkstra/dijkstra.cpp
 [bellman-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Bellman-Ford/bellman_ford.cpp
 [floyd-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Floyd-Warshall/floyd_warshall.cpp

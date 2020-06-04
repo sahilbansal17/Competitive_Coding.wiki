@@ -3,7 +3,7 @@
 ***
 
 ## 1. Beginner:
-### [Searching Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Searching)
+### [Searching Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Searching)
 
 | Title                | cpp                 | java | python | blog post |
 |----------------------|---------------------|------|--------|-----------|
@@ -17,7 +17,7 @@
 
 ***
 
-### [Sorting algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Sorting)
+### [Sorting algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Sorting)
 
 | Title          | c             | cpp                  | java             | python | blog post |
 |----------------|---------------|----------------------|------------------|--------|-----------|
@@ -34,7 +34,7 @@
 | Sort in STL    |               |                      |                  |        |           |
 ***
 
-### [Greedy Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Greedy)
+### [Greedy Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Greedy)
 
 | Title               | c                   | cpp                      | java               | python | blog post |
 |---------------------|---------------------|--------------------------|--------------------|--------|-----------|
@@ -48,7 +48,7 @@
 
 ***
 
-### [Recursion](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Recursion)
+### [Recursion](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Recursion)
 
 | Title           | c | cpp                | java         | python | blog post |
 |-----------------|---|--------------------|--------------|--------|-----------|
@@ -59,7 +59,7 @@
 
 ***
 
-### [Backtracking](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Backtracking)
+### [Backtracking](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Backtracking)
 
 | Title          | c | cpp                  | java              | python | blog post |
 |----------------|---|----------------------|-------------------|--------|-----------|
@@ -76,7 +76,7 @@
 
 ***
 
-### [Hashing Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Hashing)
+### [Hashing Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Hashing)
 
 | Title                                      | c | cpp              | java | python | blog post |
 |--------------------------------------------|---|------------------|------|--------|-----------|
@@ -88,7 +88,7 @@
 
 ***
 
-### [Stack based Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Stacks)
+### [Stack based Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Stacks)
 
 | Title                                                                   | c | cpp               | java | python | blog post |
 |-------------------------------------------------------------------------|---|-------------------|------|--------|-----------|
@@ -100,7 +100,7 @@
 
 ***
 
-### [Bitmasking](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/BitMasking)
+### [Bitmasking](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/BitMasking)
 
 | Title                                           | c | cpp                 | java | python | blog post |
 |-------------------------------------------------|---|---------------------|------|--------|-----------|
@@ -113,7 +113,7 @@
 
 ## 2. Intermediate: 
 
-### [Divide and Conquer algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Divide-and-Conquer)
+### [Divide and Conquer algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Divide-and-Conquer)
 
 | Title                   | c | cpp                         | java | python | blog post |
 |-------------------------|---|-----------------------------|------|--------|-----------|
@@ -127,7 +127,7 @@
 
 ***
 
-### [Dynamic Programming](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Dynamic-Programming)
+### [Dynamic Programming](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Dynamic-Programming)
 
 | Title                                      | c | cpp                         | java                 | python | blog post |
 |--------------------------------------------|---|-----------------------------|----------------------|--------|-----------|
@@ -157,7 +157,7 @@
 
 ## Tree Algorithms
 
-### [Binary Tree](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Trees/Binary%20tree)
+### [Binary Tree](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Trees/Binary%20tree)
  
 | Title                                         | c | cpp | java                  | python | blog post |
 |-----------------------------------------------|---|-----|-----------------------|--------|-----------|
@@ -172,7 +172,7 @@
 
 ***
 
-### [Number Theory](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Number-Theory)
+### [Number Theory](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Number-Theory)
 
 | Title                       | c | cpp                | java                     | python | blog post |
 |-----------------------------|---|--------------------|--------------------------|--------|-----------|
@@ -189,7 +189,7 @@
 
 ## 3. Proficient:
 
-### [Graph Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs)
+### [Graph Algorithms](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Graphs)
 
 | Title                                    | c                    | cpp                      | java            | python | blog post |
 |------------------------------------------|----------------------|--------------------------|-----------------|--------|-----------|
@@ -216,7 +216,7 @@
 
 ### String Algorithms
 
-### [String Processing](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/String-Processing)
+### [String Processing](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/String-Processing)
 
 | Title                                             | c | cpp | java                           | python | blog post |
 |---------------------------------------------------|---|-----|--------------------------------|--------|-----------|
@@ -228,7 +228,7 @@
 | Palindrome pair in an array of words (or strings) |   |     |                                |        |           |
 | Lexicographically minimum string rotation         |   |     |                                |        |           |
 
-### [String Matching](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/String-Matching)
+### [String Matching](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/String-Matching)
 
 | Title                        | c | cpp                       | java | python | blog post |
 |------------------------------|---|---------------------------|------|--------|-----------|
@@ -241,7 +241,7 @@
 
 ***
 
-### [Computational Geometry](https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Computational-Geometry)
+### [Computational Geometry](https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Computational-Geometry)
 
 | Title                                 | c | cpp                      | java | python | blog post |
 |---------------------------------------|---|--------------------------|------|--------|-----------|
@@ -267,134 +267,134 @@ References:
 6. Competitive Programmer's Handbook by Antti Laaksonen
 7. Competitive Programming 3 by Steven Halim
 
-[linear-search-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/linear_search.cpp
-[binary-search-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/binary_search.cpp
-[linear-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/linear_search.py
-[binary-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/binary_search.py
-[exponential-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/exponential_search.py
-[interpolation-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/interpolation_search.py
-[jump-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Searching/jump_search.py
+[linear-search-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Searching/linear_search.cpp
+[binary-search-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Searching/binary_search.cpp
+[linear-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Searching/linear_search.py
+[binary-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Searching/binary_search.py
+[exponential-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Searching/exponential_search.py
+[interpolation-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Searching/interpolation_search.py
+[jump-search-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Searching/jump_search.py
 
-[insertion-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/insertion_sort.cpp
-[insertion-sort-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/insertion_sort.py
-[bubble-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/bubble_sort.cpp
-[bubble-sort-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/bubble_sort.py
-[selection-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/selection_sort.cpp
-[heap-sort-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/heap_sort.c
-[merge-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/merge_sort.cpp
-[quick-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/Quick%20Sort.cpp
-[wave-sort-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/WaveSort.java
-[bucket-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/bucket_sort.cpp
-[counting-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/counting_sort.cpp
-[radix-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Sorting/radix_sort.cpp
+[insertion-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Sorting/insertion_sort.cpp
+[insertion-sort-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Sorting/insertion_sort.py
+[bubble-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Sorting/bubble_sort.cpp
+[bubble-sort-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Sorting/bubble_sort.py
+[selection-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Sorting/selection_sort.cpp
+[heap-sort-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Sorting/heap_sort.c
+[merge-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Sorting/merge_sort.cpp
+[quick-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Sorting/Quick%20Sort.cpp
+[wave-sort-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Sorting/WaveSort.java
+[bucket-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Sorting/bucket_sort.cpp
+[counting-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Sorting/counting_sort.cpp
+[radix-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Sorting/radix_sort.cpp
 
-[activity-selection-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Greedy/Activity_Selection.cpp
-[egyptian-fractions-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Greedy/egyptian-fractions.cpp
-[egyptian-fractions-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Greedy/egyptian-fractions.py
-[huffman-coding-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Greedy/Huffman_Coding.cpp
-[knapsack-greedy-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Greedy/knapsack.c
-[kruskal-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Greedy/Kruskal.cpp
-[coin-change-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Greedy/coin_change.java
+[activity-selection-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Greedy/Activity_Selection.cpp
+[egyptian-fractions-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Greedy/egyptian-fractions.cpp
+[egyptian-fractions-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Greedy/egyptian-fractions.py
+[huffman-coding-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Greedy/Huffman_Coding.cpp
+[knapsack-greedy-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Greedy/knapsack.c
+[kruskal-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Greedy/Kruskal.cpp
+[coin-change-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Greedy/coin_change.java
 
-[cross-word-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Backtracking/CrossWord.java
-[sudoku-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Backtracking/Sudoku.java
-[tower-of-hanoi-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Backtracking/tower_of_hanoi_modified_recursive.cpp
-[n-queen-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Backtracking/efficient_nqueen.cpp
-[n-queen-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Backtracking/nqueen.py
-[permutation-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Backtracking/permutation.cpp
+[cross-word-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Backtracking/CrossWord.java
+[sudoku-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Backtracking/Sudoku.java
+[tower-of-hanoi-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Backtracking/tower_of_hanoi_modified_recursive.cpp
+[n-queen-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Backtracking/efficient_nqueen.cpp
+[n-queen-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Backtracking/nqueen.py
+[permutation-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Backtracking/permutation.cpp
 
-[chess-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Recursion/Chess.java
-[power-set-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Recursion/PowerSet.cpp
-[subset-sum-k-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Recursion/retur_subset_sum_to_K.cpp
-[replace-pi-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Recursion/Replace_pi%20_(recursive).cpp
+[chess-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Recursion/Chess.java
+[power-set-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Recursion/PowerSet.cpp
+[subset-sum-k-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Recursion/retur_subset_sum_to_K.cpp
+[replace-pi-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Recursion/Replace_pi%20_(recursive).cpp
 
-[convex-hull-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/convex_hull.cpp 
-[karatsuba-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/karatsuba_fast_multiplication.cpp
-[median-finding-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/median_finding.cpp
-[weighted-job-sched-dc-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/weighted_job_scheduling.cpp
-[closest-pair-of-points-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/closest_pair_of_points.cpp
-[closest-pair-of-points-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Divide-and-Conquer/closest-pair-of-points.py
+[convex-hull-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Divide-and-Conquer/convex_hull.cpp 
+[karatsuba-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Divide-and-Conquer/karatsuba_fast_multiplication.cpp
+[median-finding-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Divide-and-Conquer/median_finding.cpp
+[weighted-job-sched-dc-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Divide-and-Conquer/weighted_job_scheduling.cpp
+[closest-pair-of-points-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Divide-and-Conquer/closest_pair_of_points.cpp
+[closest-pair-of-points-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Divide-and-Conquer/closest-pair-of-points.py
 
-[fibonacci-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/fibonacci.cpp
-[kadane-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/Kadane%20Algorithm.cpp
-[matrix-sum-dp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/matrix_sum_query.cpp
-[lis-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/longest_increasing_subsequence.cpp
-[knapsack-dp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/modified_knapsack.cpp
-[tsp-dp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/travelling_salesman.cpp
-[rod-cutting-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/rod_cutting.cpp
-[edit-distance-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/min_steps_to_converts_one_sting_to_other.cpp
-[egg-dropping-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/EggDroppingPuzzle.java
-[goldmine-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/Goldmine.java
-[lbs-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/LBS.java
-[lcs-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/LCS.cpp 
-[mpc-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/MPC.java
-[max-square-dp-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/MaxSquareSubmatrix.java
-[subset-sum-dp-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/SubsetSum.java
-[weighted-job-sched-dp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/Weighted_Job_Scheduling.cpp
-[min-cost-path-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/min_cost_path.cpp
-[min-steps-1-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Dynamic-Programming/min_steps_to_1.cpp
+[fibonacci-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/fibonacci.cpp
+[kadane-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/Kadane%20Algorithm.cpp
+[matrix-sum-dp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/matrix_sum_query.cpp
+[lis-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/longest_increasing_subsequence.cpp
+[knapsack-dp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/modified_knapsack.cpp
+[tsp-dp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/travelling_salesman.cpp
+[rod-cutting-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/rod_cutting.cpp
+[edit-distance-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/min_steps_to_converts_one_sting_to_other.cpp
+[egg-dropping-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/EggDroppingPuzzle.java
+[goldmine-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/Goldmine.java
+[lbs-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/LBS.java
+[lcs-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/LCS.cpp 
+[mpc-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/MPC.java
+[max-square-dp-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/MaxSquareSubmatrix.java
+[subset-sum-dp-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/SubsetSum.java
+[weighted-job-sched-dp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/Weighted_Job_Scheduling.cpp
+[min-cost-path-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/min_cost_path.cpp
+[min-steps-1-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Dynamic-Programming/min_steps_to_1.cpp
 
-[k-far-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Trees/Binary%20tree/KFar.java
-[lca-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Trees/Binary%20tree/LCA.java
-[root-to-leaf-k-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Trees/Binary%20tree/RootToLeaf.java
-[is-bst-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Trees/Binary%20tree/isBST.java
-[cousin-nodes-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Trees/Binary%20tree/printCousins.java
-[top-view-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Trees/Binary%20tree/topView.java
-[vertical-view-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Trees/Binary%20tree/verticalPrint.java
+[k-far-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Trees/Binary%20tree/KFar.java
+[lca-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Trees/Binary%20tree/LCA.java
+[root-to-leaf-k-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Trees/Binary%20tree/RootToLeaf.java
+[is-bst-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Trees/Binary%20tree/isBST.java
+[cousin-nodes-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Trees/Binary%20tree/printCousins.java
+[top-view-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Trees/Binary%20tree/topView.java
+[vertical-view-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Trees/Binary%20tree/verticalPrint.java
 
-[fib-sum-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/fibonacci_sum.cpp
-[gcd-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/greatest_common_divisor.cpp
-[ncr-mod-p-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/ncr_modulo_p.cpp
-[power-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/power.cpp
-[sieve-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/sieve_of_eratosthenes.cpp
-[fermat-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/Primality-Tests/fermat.cpp
-[miller-rabin-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/Primality-Tests/miller_rabin.cpp
-[range-query-maths-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Number-Theory/Range%20Queries/RangeQuery.java
+[fib-sum-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Number-Theory/fibonacci_sum.cpp
+[gcd-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Number-Theory/greatest_common_divisor.cpp
+[ncr-mod-p-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Number-Theory/ncr_modulo_p.cpp
+[power-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Number-Theory/power.cpp
+[sieve-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Number-Theory/sieve_of_eratosthenes.cpp
+[fermat-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Number-Theory/Primality-Tests/fermat.cpp
+[miller-rabin-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Number-Theory/Primality-Tests/miller_rabin.cpp
+[range-query-maths-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Number-Theory/Range%20Queries/RangeQuery.java
 
 
-[bfs-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs/Breadth-First-Search
-[bfs-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Breadth-First-Search/bfs.py
-[dfs-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs/Depth-First-Search
-[dfs-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Depth-First-Search/dfs.py
-[iddfs-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Depth-First-Search/iddfs.cpp
-[iddfs-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Depth-First-Search/iddfs.py
-[top-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs/Topological-sorting
-[top-sort-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Topological-sorting/topological_sort.py
-[bipartite-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Algorithms/Graphs/Bipartite-Graph
-[bipartite-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Bipartite-Graph/bipartite.py
-[dijkstra-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Dijkstra/dijkstra.cpp
-[bellman-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Bellman-Ford/bellman_ford.cpp
-[floyd-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Floyd-Warshall/floyd_warshall.cpp
-[johnson-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Johnson-Algorithm/johnson_shortest_path.cpp
-[prim-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/MST/prim_adj_list_2.cpp
-[kruskal-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/MST/kruskal_adj_list.cpp
-[boruvka-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/MST/boruvkas_adj_list.cpp
-[kosaraju-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Connectivity/scc_kosaraju.cpp
-[tarjan-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Connectivity/scc_tarjan.cpp
-[articulation-point-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Articulation-Points/articulation_adj_matrix.cpp
-[biconnected-graph-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Articulation-Points/biconnected_graph.cpp
-[biconnected-comp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Articulation-Points/biconnected_components.cpp
-[bellman-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Bellman-Ford/bellman_ford.c
-[floyd-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Floyd-Warshall/floyd_warshall.c
-[dijsktra-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/Dijkstra/GraphController.java
-[cycle-union-find-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Graphs/DetectCycleUnionFind.c
+[bfs-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Graphs/Breadth-First-Search
+[bfs-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Breadth-First-Search/bfs.py
+[dfs-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Graphs/Depth-First-Search
+[dfs-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Depth-First-Search/dfs.py
+[iddfs-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Depth-First-Search/iddfs.cpp
+[iddfs-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Depth-First-Search/iddfs.py
+[top-sort-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Graphs/Topological-sorting
+[top-sort-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Topological-sorting/topological_sort.py
+[bipartite-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Algorithms/Graphs/Bipartite-Graph
+[bipartite-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Bipartite-Graph/bipartite.py
+[dijkstra-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Dijkstra/dijkstra.cpp
+[bellman-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Bellman-Ford/bellman_ford.cpp
+[floyd-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Floyd-Warshall/floyd_warshall.cpp
+[johnson-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Johnson-Algorithm/johnson_shortest_path.cpp
+[prim-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/MST/prim_adj_list_2.cpp
+[kruskal-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/MST/kruskal_adj_list.cpp
+[boruvka-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/MST/boruvkas_adj_list.cpp
+[kosaraju-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Connectivity/scc_kosaraju.cpp
+[tarjan-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Connectivity/scc_tarjan.cpp
+[articulation-point-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Articulation-Points/articulation_adj_matrix.cpp
+[biconnected-graph-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Articulation-Points/biconnected_graph.cpp
+[biconnected-comp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Articulation-Points/biconnected_components.cpp
+[bellman-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Bellman-Ford/bellman_ford.c
+[floyd-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Floyd-Warshall/floyd_warshall.c
+[dijsktra-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/Dijkstra/GraphController.java
+[cycle-union-find-c]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Graphs/DetectCycleUnionFind.c
 
-[cuckoo-hashing]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Hashing/cuckoo_hashing.cpp
+[cuckoo-hashing]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Hashing/cuckoo_hashing.cpp
 
-[bal-parenthesis]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Stacks/balanced_parenthesis.cpp
-[bal-parenthesis-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Stacks/Python/balanced_paranthesis.py
+[bal-parenthesis]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Stacks/balanced_parenthesis.cpp
+[bal-parenthesis-py]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Stacks/Python/balanced_paranthesis.py
 
-[count-setbits-all]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/BitMasking/count_total_set_bits_to_n.cpp
-[modular-exp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/BitMasking/fast_exponentiation_modulo.cpp
+[count-setbits-all]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/BitMasking/count_total_set_bits_to_n.cpp
+[modular-exp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/BitMasking/fast_exponentiation_modulo.cpp
 
-[subsequences-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/String-Processing/Subsequences.java
-[longest-repeated-subseq-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/String-Processing/LongestRepeatedSubsequence.java	
-[edit-distance-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/String-Processing/EditDistance.java	
+[subsequences-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/String-Processing/Subsequences.java
+[longest-repeated-subseq-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/String-Processing/LongestRepeatedSubsequence.java	
+[edit-distance-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/String-Processing/EditDistance.java	
 
-[naive-string-search-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/String-Matching/NAIVE_STRING_SEARCHING.cpp
-[kmp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/String-Matching/KMP.cpp
-[robin-karp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/String-Matching/Rabin-Karp.cpp
+[naive-string-search-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/String-Matching/NAIVE_STRING_SEARCHING.cpp
+[kmp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/String-Matching/KMP.cpp
+[robin-karp-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/String-Matching/Rabin-Karp.cpp
 	
-[orientation-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Computational-Geometry/Lines/orienatation_3_points.cpp	
-[line-seg-intersect-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Computational-Geometry/Lines/line_segments_intersection.cpp	
-[convex-jarvis-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Algorithms/Computational-Geometry/Convex-Hull/convex_hull_jarvis.cpp
+[orientation-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Computational-Geometry/Lines/orienatation_3_points.cpp	
+[line-seg-intersect-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Computational-Geometry/Lines/line_segments_intersection.cpp	
+[convex-jarvis-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Algorithms/Computational-Geometry/Convex-Hull/convex_hull_jarvis.cpp

@@ -170,62 +170,62 @@ References:
 2. [CodeChef Discuss: List of DS Algo](https://discuss.codechef.com/questions/48877/data-structures-and-algorithms)
 3. [Quora: List of DS that a competitive programmer must know](https://www.quora.com/What-is-a-list-of-data-structures-that-a-competitive-programmer-must-know)
 
-[delete-array-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Array/deletion.cpp
-[array-doubling-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Array/amortisation.cpp
-[dynamic-arrays-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Array/dynamic_array.cpp
-[vector-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Array/vector.cpp
-[array-rotation-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Array/rotate_an_array.c
+[delete-array-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Array/deletion.cpp
+[array-doubling-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Array/amortisation.cpp
+[dynamic-arrays-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Array/dynamic_array.cpp
+[vector-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Array/vector.cpp
+[array-rotation-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Array/rotate_an_array.c
 
-[list-implementation-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Linked-Lists/list-implementation.cpp
-[reverse-ll-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Linked-Lists/reverse_linked_list.cpp
-[add-ll-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Linked-Lists/SumLists.java
-[multiply-ll-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Linked-Lists/multiply.cpp
-[merge-sort-ll-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Linked-Lists/merge_sort.cpp
-[list-stl-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Linked-Lists/list_using_stl.cpp
-[forward-list-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Linked-Lists/forwardlist_using_stl.cpp
-[ll-cycle-detect-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Linked-Lists/floyd_cycle_detection.java
-[ll-partition-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Linked-Lists/PartitionList.java
-[ll-palindrome-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Linked-Lists/Palindrome.java
-[intersection-ll-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Linked-Lists/Intersection.java
-[delete-middle-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Linked-Lists/DeleteMiddleNode.java
+[list-implementation-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Linked-Lists/list-implementation.cpp
+[reverse-ll-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Linked-Lists/reverse_linked_list.cpp
+[add-ll-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Linked-Lists/SumLists.java
+[multiply-ll-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Linked-Lists/multiply.cpp
+[merge-sort-ll-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Linked-Lists/merge_sort.cpp
+[list-stl-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Linked-Lists/list_using_stl.cpp
+[forward-list-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Linked-Lists/forwardlist_using_stl.cpp
+[ll-cycle-detect-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Linked-Lists/floyd_cycle_detection.java
+[ll-partition-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Linked-Lists/PartitionList.java
+[ll-palindrome-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Linked-Lists/Palindrome.java
+[intersection-ll-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Linked-Lists/Intersection.java
+[delete-middle-java]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Linked-Lists/DeleteMiddleNode.java
 
-[hashmap-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/HashMap/hashmap_implementation.cpp
+[hashmap-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/HashMap/hashmap_implementation.cpp
 
-[stack-array-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Stacks/stack_using_arrays.cpp
-[stack-ll-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Stacks/stack_using_linked_list.cpp
-[stl-stack]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Stacks/stl_stack.cpp
-[infix-to-postfix-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Stacks/infix_to_postfix_Evaluate.cpp
+[stack-array-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Stacks/stack_using_arrays.cpp
+[stack-ll-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Stacks/stack_using_linked_list.cpp
+[stl-stack]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Stacks/stl_stack.cpp
+[infix-to-postfix-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Stacks/infix_to_postfix_Evaluate.cpp
 
-[queue-array-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Queues/QueueUsingArray.cpp
-[queue-ll-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Queues/QueueUsingLinkedList.cpp
-[stl-queue]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Queues/stl_queue.cpp
-[max-pq-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Queues/max_priority_queue.cpp
-[min-pq-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Queues/min_priority_queue.cpp
-[stl-pq]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Queues/stl_priority_queue.cpp
+[queue-array-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Queues/QueueUsingArray.cpp
+[queue-ll-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Queues/QueueUsingLinkedList.cpp
+[stl-queue]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Queues/stl_queue.cpp
+[max-pq-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Queues/max_priority_queue.cpp
+[min-pq-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Queues/min_priority_queue.cpp
+[stl-pq]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Queues/stl_priority_queue.cpp
 
-[construct-binary-tree-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/constructing_binary_tree_from_traversal.cpp
-[dia-btree-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/diameter_binary_tree.cpp
-[generic-tree-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/generic_tree.cpp
-[bst-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/BST_insert-traverse-search-delete.cpp
-[ll-to-bst-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/list_to_BST.cpp
-[largest-bst-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/largest_BST.cpp
-[morris-traversal-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/morris_traversal.cpp
-[check-nary-trees]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/mirrors.cpp
-[stl-map]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/stl_map.cpp
-[stl-set]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/stl_set.cpp
-[check-subtree-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trees/subtree_checker.cpp
-[lca-algos-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Data%20Structures/Trees/LCA
-[generic-tree-java]: https://github.com/sahilbansal17/Competitive_Coding/tree/master/Data%20Structures/Trees/Generic%20Tree
+[construct-binary-tree-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Trees/constructing_binary_tree_from_traversal.cpp
+[dia-btree-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Trees/diameter_binary_tree.cpp
+[generic-tree-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Trees/generic_tree.cpp
+[bst-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Trees/BST_insert-traverse-search-delete.cpp
+[ll-to-bst-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Trees/list_to_BST.cpp
+[largest-bst-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Trees/largest_BST.cpp
+[morris-traversal-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Trees/morris_traversal.cpp
+[check-nary-trees]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Trees/mirrors.cpp
+[stl-map]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Trees/stl_map.cpp
+[stl-set]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Trees/stl_set.cpp
+[check-subtree-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Trees/subtree_checker.cpp
+[lca-algos-cpp]: https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Data%20Structures/Trees/LCA
+[generic-tree-java]: https://github.com/sahilbansal17/Competitive_Coding/tree/dsa_old/Data%20Structures/Trees/Generic%20Tree
 
-[heap-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Heaps/heap.cpp
-[stl-pq-max]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Heaps/stl_priority_queue.cpp
-[stl-pq-min]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Heaps/stl_priority_queue_minHeap.cpp
-[merge-heaps-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Heaps/merging_two_heaps.cpp
+[heap-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Heaps/heap.cpp
+[stl-pq-max]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Heaps/stl_priority_queue.cpp
+[stl-pq-min]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Heaps/stl_priority_queue_minHeap.cpp
+[merge-heaps-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Heaps/merging_two_heaps.cpp
 
-[seg-tree-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/SegmentTree/SegmentTree.cpp
-[seg-lazy-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/SegmentTree/LazyPropagation.cpp
+[seg-tree-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/SegmentTree/SegmentTree.cpp
+[seg-lazy-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/SegmentTree/LazyPropagation.cpp
 
-[trie-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trie/trie.cpp
-[pattern-matching-trie-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/Trie/pattern_matching_with_Trie_DS.cpp
+[trie-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Trie/trie.cpp
+[pattern-matching-trie-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/Trie/pattern_matching_with_Trie_DS.cpp
 
-[bit-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/master/Data%20Structures/BinaryIndexedTree/binary-indexed-tree.cpp
+[bit-cpp]: https://github.com/sahilbansal17/Competitive_Coding/blob/dsa_old/Data%20Structures/BinaryIndexedTree/binary-indexed-tree.cpp
